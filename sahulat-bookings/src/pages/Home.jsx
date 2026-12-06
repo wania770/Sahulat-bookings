@@ -20,8 +20,8 @@ export default function Home() {
   return (
     <>
       <div className="hero">
-        <h1>Pakistan ka Super App — Sahulat</h1>
-        <p>Plumber, Electrician, Tutor, Doctor — sab ek jagah. North Karachi se Clifton tak.</p>
+        <h1>Pakistan's Super App — Sahulat</h1>
+        <p>Plumber, Electrician, Tutor, Doctor — all in one place. From North Karachi to Clifton.</p>
         <Link to="/signup"><button style={{ background: 'white', color: '#0a7a5c' }}>Book a Service</button></Link>
       </div>
 
@@ -31,7 +31,7 @@ export default function Home() {
           <option>Plumber</option><option>Electrician</option><option>AC Technician</option>
           <option>Cleaner</option><option>Tutor</option><option>Beautician</option>
         </select>
-        <input placeholder="Area likho: North Karachi, Gulshan..." value={area} onChange={e => setArea(e.target.value)} />
+        <input placeholder="Search Area: North Karachi, Gulshan..." value={area} onChange={e => setArea(e.target.value)} />
       </div>
 
       <h2>Approved Providers ({providers.length})</h2>
@@ -46,7 +46,7 @@ export default function Home() {
           </div>
         ))}
       </div>
-      {providers.length === 0 && <p>Abhi koi approved provider nahi hai. Admin se approve karwao.</p>}
+      {providers.length === 0 && <p>No approved providers yet.</p>}
     </>
   )
 }

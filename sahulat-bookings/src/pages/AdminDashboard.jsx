@@ -43,7 +43,7 @@ export default function AdminDashboard() {
           <button className="secondary" onClick={() => approve(p.id, 'rejected')}>Reject</button>
         </div>
       ))}
-      {pending.length === 0 && <p>Koi pending provider nahi hai.</p>}
+      {pending.length === 0 && <p>No pending providers.</p>}
 
       <h3>All Bookings</h3>
       {bookings.map(b => (

@@ -15,7 +15,7 @@ export default function Signup() {
     await supabase.from('profiles').insert({ id: userId, full_name: form.full_name, role: form.role, phone: form.phone })
     if (form.role === 'provider') {
       await supabase.from('providers').insert({ user_id: userId, category: 'Electrician', areas: 'North Karachi', price_min: 500, price_max: 2000, status: 'pending', bio: 'New provider' })
-      alert('Provider account Pending hai. Admin approve karega tabhi dikhoge.')
+      alert('Provider account is Pending. Admin will approve it..')
     }
     navigate('/login')
   }

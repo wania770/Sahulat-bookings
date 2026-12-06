@@ -28,8 +28,8 @@ export default function ProviderDashboard({ user }) {
     load()
   }
 
-  if (!myProvider) return <p>Provider profile nahi mila. Signup dobara karo.</p>
-  if (myProvider.status !== 'approved') return <div className="card"><h2>Pending Approval</h2><p>Tumhara account Admin ke approval ka wait kar raha hai. Approved hone ke baad jobs yahan dikhengi.</p></div>
+  if (!myProvider) return <p>Provider profile not found. Please signup again.</p>
+  if (myProvider.status !== 'approved') return <div className="card"><h2>Pending Approval</h2><p>Your provider profile is pending approval from the admin.</p></div>
 
   return (
     <>
@@ -49,7 +49,7 @@ export default function ProviderDashboard({ user }) {
           </div>
         ))}
       </div>
-      {jobs.length === 0 && <p>Abhi koi job nahi hai.</p>}
+      {jobs.length === 0 && <p>No jobs available.</p>}
     </>
   )
 }
