@@ -1,0 +1,17 @@
+* { box-sizing: border-box; font-family: Arial, sans-serif; }
+body { margin: 0; background: #f6f8f7; color: #111; }
+a { text-decoration: none; color: #0a7a5c; }
+.navbar { background: #0a7a5c; color: white; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; }
+.navbar a { color: white; margin-left: 14px; font-weight: bold; }
+.container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+.card { background: white; border-radius: 12px; padding: 16px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); margin-bottom: 14px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+input, select, textarea { width: 100%; padding: 10px; margin: 6px 0 12px; border: 1px solid #ddd; border-radius: 8px; }
+button { background: #0a7a5c; color: white; border: none; padding: 10px 16px; border-radius: 8px; cursor: pointer; font-weight: bold; }
+button.secondary { background: #eee; color: #111; }
+.badge { display: inline-block; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: bold; background: #fff3cd; }
+.badge.Accepted { background: #d1ecf1; }
+.badge.Completed { background: #d4edda; }
+.badge.Cancelled, .badge.Rejected { background: #f8d7da; }
+.hero { background: #0a7a5c; color: white; padding: 30px; border-radius: 14px; margin-bottom: 18px; }
+.flex { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }

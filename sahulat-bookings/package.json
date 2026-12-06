@@ -1,0 +1,22 @@
+{
+  "name": "sahulat-bookings",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.44.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.23.0"
+  },
+  "devDependencies": {
+    "@rollup/wasm-node": "^4.70.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.3.0"
+  }
+}
